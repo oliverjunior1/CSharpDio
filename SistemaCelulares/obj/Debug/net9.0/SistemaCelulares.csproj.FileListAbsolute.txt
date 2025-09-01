@@ -1,0 +1,14 @@
+C:\Users\Olive\CSharp\SistemaCelulares\bin\Debug\net9.0\SistemaCelulares.exe
+C:\Users\Olive\CSharp\SistemaCelulares\bin\Debug\net9.0\SistemaCelulares.deps.json
+C:\Users\Olive\CSharp\SistemaCelulares\bin\Debug\net9.0\SistemaCelulares.runtimeconfig.json
+C:\Users\Olive\CSharp\SistemaCelulares\bin\Debug\net9.0\SistemaCelulares.dll
+C:\Users\Olive\CSharp\SistemaCelulares\bin\Debug\net9.0\SistemaCelulares.pdb
+C:\Users\Olive\CSharp\SistemaCelulares\obj\Debug\net9.0\SistemaCelulares.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Olive\CSharp\SistemaCelulares\obj\Debug\net9.0\SistemaCelulares.AssemblyInfoInputs.cache
+C:\Users\Olive\CSharp\SistemaCelulares\obj\Debug\net9.0\SistemaCelulares.AssemblyInfo.cs
+C:\Users\Olive\CSharp\SistemaCelulares\obj\Debug\net9.0\SistemaCelulares.csproj.CoreCompileInputs.cache
+C:\Users\Olive\CSharp\SistemaCelulares\obj\Debug\net9.0\SistemaCelulares.dll
+C:\Users\Olive\CSharp\SistemaCelulares\obj\Debug\net9.0\refint\SistemaCelulares.dll
+C:\Users\Olive\CSharp\SistemaCelulares\obj\Debug\net9.0\SistemaCelulares.pdb
+C:\Users\Olive\CSharp\SistemaCelulares\obj\Debug\net9.0\SistemaCelulares.genruntimeconfig.cache
+C:\Users\Olive\CSharp\SistemaCelulares\obj\Debug\net9.0\ref\SistemaCelulares.dll
